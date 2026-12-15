@@ -272,5 +272,16 @@
   "veille_technologique_apprentissage_continu": "Apprentissage continu",
   "veille_technologique_culture_numerique": "Culture numérique",
   "veille_technologique_autonomie": "Autonomie",
-  "veille_technologique_meta_description": "Veille sur les innovations numériques, l’intelligence artificielle et le développement web."
+  "veille_technologique_meta_description": "Veille sur les innovations numériques, l’intelligence artificielle et le développement web.",
+  "appmeteo_gallery_title": "AppMeteo – Aperçu de l’application",
+  "appmeteo_gallery_link": "Voir les captures du projet",
+  "appmeteo_paris_title": "Météo à Paris",
+  "appmeteo_paris_desc": "Conditions actuelles, température ressentie, humidité et recherche de ville.",
+  "appmeteo_paris_alt": "Interface météo AppMeteo affichant Paris",
+  "appmeteo_favoris_title": "Gestion des favoris",
+  "appmeteo_favoris_desc": "Accès rapide aux villes enregistrées et possibilité de les supprimer.",
+  "appmeteo_favoris_alt": "Panneau des villes favorites dans AppMeteo",
+  "appmeteo_avadi_title": "Heure locale à Avadi",
+  "appmeteo_avadi_desc": "Affichage de la météo et de la date et de l’heure locales selon la ville recherchée.",
+  "appmeteo_avadi_alt": "AppMeteo affichant la météo et l’heure locale à Avadi, en Inde"
 }

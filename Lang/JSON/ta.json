@@ -272,5 +272,16 @@
   "veille_technologique_apprentissage_continu": "தொடர்ச்சியான கற்றல்",
   "veille_technologique_culture_numerique": "டிஜிட்டல் அறிவு",
   "veille_technologique_autonomie": "சுயமாகச் செயல்படுதல்",
-  "veille_technologique_meta_description": "டிஜிட்டல் புதுமைகள், செயற்கை நுண்ணறிவு மற்றும் வலை மேம்பாடு பற்றிய தொழில்நுட்பக் கண்காணிப்பு."
+  "veille_technologique_meta_description": "டிஜிட்டல் புதுமைகள், செயற்கை நுண்ணறிவு மற்றும் வலை மேம்பாடு பற்றிய தொழில்நுட்பக் கண்காணிப்பு.",
+  "appmeteo_gallery_title": "AppMeteo – செயலியின் முன்னோட்டம்",
+  "appmeteo_gallery_link": "திட்டத்தின் திரைப்பிடிப்புகளைப் பார்க்கவும்",
+  "appmeteo_paris_title": "பாரிஸின் வானிலை",
+  "appmeteo_paris_desc": "தற்போதைய வானிலை, உணரப்படும் வெப்பநிலை, ஈரப்பதம் மற்றும் நகரத் தேடல்.",
+  "appmeteo_paris_alt": "பாரிஸின் வானிலையைக் காட்டும் AppMeteo இடைமுகம்",
+  "appmeteo_favoris_title": "விருப்ப நகரங்களை நிர்வகித்தல்",
+  "appmeteo_favoris_desc": "சேமித்த நகரங்களை விரைவாக அணுகவும் பட்டியலிலிருந்து நீக்கவும் முடியும்.",
+  "appmeteo_favoris_alt": "AppMeteo செயலியின் விருப்ப நகரங்கள் பட்டியல்",
+  "appmeteo_avadi_title": "ஆவடியின் உள்ளூர் நேரம்",
+  "appmeteo_avadi_desc": "தேடப்பட்ட நகரத்தின் வானிலை, உள்ளூர் தேதி மற்றும் நேரத்தைக் காட்டுகிறது.",
+  "appmeteo_avadi_alt": "இந்தியாவின் ஆவடியில் வானிலை மற்றும் உள்ளூர் நேரத்தைக் காட்டும் AppMeteo"
 }
