@@ -1,73 +1,68 @@
 {
-  "footer_rights": "© 2026 All rights reserved — Foulail Oumar",
-
-  "accueil_title": "Welcome to the Portfolio of Foulail Oumar",
-  "accueil_subtitle": "Web & Mobile Developer",
-
-  "skills_title": "Main Skills",
+  "footer_rights": "© 2026 All rights reserved — Oumar Foulail",
+  "accueil_title": "Welcome to Oumar Foulail’s portfolio",
+  "accueil_subtitle": "Junior Front-End Web Developer (React)",
+  "skills_title": "Skills",
   "professional_goal": "Professional Goal",
   "why_bts": "Why I Chose This Program",
   "availability": "Availability",
-
   "certifications_title": "Certifications",
   "certifications_intro": "Here are the certifications I obtained during my studies and professional training.",
-
-  "projects_title": "My Projects",
+  "projects_title": "My projects",
   "projects_intro": "Discover the projects completed during my BTS SIO studies, my O'Clock training and my professional experiences.",
-
-  "contact_intro": "Feel free to contact me for any question, collaboration or professional opportunity.",
-
+  "contact_intro": "Explore my projects on GitHub or contact me about professional opportunities.",
   "contact_email_label": "Email",
   "contact_email_placeholder": "Your email address",
-
   "contact_message_label": "Message",
   "contact_message_placeholder": "Your message...",
-
   "contact_button": "Send Message",
-
   "contact_success": "Message sent successfully! Thank you 🙏",
-
   "profil_title": "Profile",
-
-  "profil_description_1": "My name is Foulail Oumar and I am a Web & Mobile Developer.",
-
-  "profil_description_2": "Passionate about information technology and web development, I continuously improve my technical skills through personal and professional projects.",
-
-  "profil_description_3": "My goal is to keep learning, gain experience and contribute to meaningful digital projects.",
-
+  "profil_description_1": "My name is Oumar Foulail, a junior front-end web developer (React).",
+  "profil_description_2": "I build responsive interfaces with HTML, CSS, JavaScript and React.",
+  "profil_description_3": "I am seeking a junior front-end developer position in the Paris region.",
   "veille_title": "Technology Watch",
-
   "veille_intro": "Monitoring technological innovations and the evolution of artificial intelligence.",
-
   "veille_definition": "Technology watch consists of continuously monitoring innovations, tools and trends in order to anticipate changes in the IT sector.",
-
   "veille_ai": "Artificial Intelligence",
-
   "veille_ai_desc": "Artificial Intelligence is rapidly transforming the digital world through tools such as ChatGPT, Gemini, Mistral AI and GitHub Copilot.",
-
   "veille_analysis": "Personal Analysis",
-
   "veille_analysis_desc": "Artificial Intelligence is a powerful tool that can improve productivity and learning when used with critical thinking and understanding.",
-
   "bts_title": "BTS SIO",
-
   "bts_intro": "The BTS SIO (IT Services for Organizations) is a two-year French degree focused on information technology and software development.",
-
   "bts_slam": "SLAM Option",
-
   "bts_slam_desc": "Software Solutions and Business Applications, focused on software and web development.",
-
   "bts_sisr": "SISR Option",
-
   "bts_sisr_desc": "Infrastructure, Systems and Networks Solutions, focused on networks, servers and cybersecurity.",
-
   "oclock_title": "O'Clock Training",
-
   "oclock_intro": "I joined O'Clock to follow the Web & Mobile Developer training program and strengthen my development skills.",
-
   "oclock_skills": "Skills Acquired",
-
   "oclock_project": "Main Project: CineDelices",
-
-  "oclock_project_desc": "A full-stack application combining cooking recipes with movies, TV series and animation works."
+  "oclock_project_desc": "A full-stack application combining cooking recipes with movies, TV series and animation works.",
+  "about_title": "About me",
+  "about_p1": "I trained at O’clock (Barcelona cohort) and earned the CCP1 front-end certificate of the French DWWM professional qualification.",
+  "about_p2": "I build responsive web interfaces with HTML, CSS, JavaScript and React.",
+  "about_p3": "My projects have also introduced me to back-end development, REST APIs and databases with Node.js, Express and PostgreSQL.",
+  "about_p4": "I am seeking a junior front-end developer position in the Paris region.",
+  "projects_button": "Discover my projects",
+  "contact_title": "Contact",
+  "footer_follow": "Follow me",
+  "profil_p1": "My name is Oumar Foulail, a junior front-end web developer (React).",
+  "profil_p2": "I studied BTS SIO (SLAM) from 2022 to 2024.",
+  "profil_p3": "I am preparing for the 2027 BTS SIO examination as an independent candidate.",
+  "profil_p4": "I trained at O’clock and earned the CCP1 front-end certificate of the DWWM qualification.",
+  "home_cv": "Download my CV",
+  "home_contact": "Contact me",
+  "home_front": "Front-end",
+  "home_back": "Back-end and databases (complementary skills)",
+  "home_tools": "Tools and CMS",
+  "menu_home": "Home",
+  "menu_profile": "Profile",
+  "menu_bts": "BTS SIO",
+  "menu_oclock": "O’Clock",
+  "menu_projects": "Projects",
+  "menu_stage": "Internships",
+  "menu_veille": "Technology Watch",
+  "menu_certif": "Certifications",
+  "menu_contact": "Contact"
 }

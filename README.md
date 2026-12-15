@@ -49,8 +49,8 @@ et à l’école O’Clock pour la formation Développeur Web & Web Mobile.
 
 🧑‍💻 Auteur
 
-Foulail Oumar
-Passionné d’informatique, futur développeur full-stack.
+Oumar Foulail
+Développeur Web Front-End junior (React), formé chez O’clock et titulaire du CCP1 DWWM.
 
 🔗 GitHub : https://github.com/FoulailOumar93
 

@@ -8,28 +8,22 @@
   "menu_veille": "Veille Technologique",
   "menu_certif": "Certifications",
   "menu_contact": "Contact",
-
   "footer_follow": "Me suivre",
-  "footer_rights": "© 2025 Tous droits réservés — Foulail Oumar",
-
-  "accueil_title": "Bienvenue sur le portfolio de Foulail Oumar",
-  "accueil_subtitle": "Étudiant O'Clock — Développeur Web & Mobile",
-
+  "footer_rights": "© 2026 Tous droits réservés — Oumar Foulail",
+  "accueil_title": "Bienvenue sur le portfolio d’Oumar Foulail",
+  "accueil_subtitle": "Développeur Web Front-End junior (React)",
   "profil_title": "Profil",
-  "profil_p1": "Je m’appelle Foulail Oumar, j’ai 22 ans et je suis passionné par l’informatique.",
-  "profil_p2": "J’ai suivi une formation orientée développement et systèmes informatiques.",
-  "profil_p3": "J’ai obtenu un BTS SIO option SLAM.",
-  "profil_p4": "J’ai ensuite intégré l’école O’Clock pour me spécialiser en développement Web et Mobile.",
+  "profil_p1": "Je m’appelle Oumar Foulail, développeur Web Front-End junior (React).",
+  "profil_p2": "J’ai suivi des études en BTS SIO option SLAM de 2022 à 2024.",
+  "profil_p3": "Je prépare l’examen du BTS SIO en candidat libre pour 2027.",
+  "profil_p4": "Formé chez O’clock, j’ai validé le CCP1 du titre professionnel DWWM.",
   "profil_p5": "",
-
   "profil_exp_title": "Expérience professionnelle",
   "profil_exp_p1": "J’ai réalisé plusieurs stages dans des structures publiques et privées.",
   "profil_exp_p2": "Ces expériences m’ont permis de renforcer mes compétences techniques et professionnelles.",
   "profil_exp_cv": "Télécharger le CV",
-
   "profil_qualities_title": "Mes qualités",
   "profil_q_p": "Rigoureux, motivé, curieux et passionné par l’apprentissage.",
-
   "veille_title": "Veille Technologique",
   "veille_heading": "Veille Technologique",
   "veille_intro": "Analyse et suivi des évolutions technologiques dans le numérique et l’intelligence artificielle.",
@@ -41,10 +35,23 @@
   "veille_ia_desc": "L’intelligence artificielle évolue rapidement avec des outils comme ChatGPT, Gemini ou Mistral AI.",
   "veille_google_desc": "Google Alerts permet de recevoir automatiquement des informations ciblées.",
   "veille_analyse_desc": "L’IA est un outil puissant mais doit être utilisée avec esprit critique.",
-
   "contact_title": "Contact",
   "contact_email_placeholder": "Votre email...",
   "contact_message_placeholder": "Votre message...",
   "contact_button": "Envoyer",
-  "contact_success": "Message envoyé ! Merci 🙏"
+  "contact_success": "Message envoyé ! Merci 🙏",
+  "about_title": "À propos de moi",
+  "about_p1": "Formé chez O’clock (promotion Barcelone), je suis titulaire du CCP1 du titre professionnel Développeur Web et Web Mobile (DWWM).",
+  "about_p2": "Je développe des interfaces web responsives avec HTML, CSS, JavaScript et React.",
+  "about_p3": "Mes projets m’ont également permis d’aborder le back-end, les API REST et les bases de données avec Node.js, Express et PostgreSQL.",
+  "about_p4": "Je recherche un poste de développeur Front-End junior en CDI ou CDD en Île-de-France.",
+  "projects_button": "Découvrir mes projets",
+  "skills_title": "Compétences",
+  "projects_title": "Mes projets",
+  "contact_intro": "Découvrez mes projets sur GitHub ou contactez-moi pour une opportunité professionnelle.",
+  "home_cv": "Télécharger mon CV",
+  "home_contact": "Me contacter",
+  "home_front": "Front-end",
+  "home_back": "Back-end et bases de données (compétences complémentaires)",
+  "home_tools": "Outils et CMS"
 }
