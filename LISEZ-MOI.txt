@@ -1,0 +1,10 @@
+CORRECTION DES TRADUCTIONS — PORTFOLIO OUMAR FOULAIL
+
+1. Sauvegardez votre portfolio actuel.
+2. Décompressez ce ZIP à la racine du portfolio (dossier contenant HTML, JS, CSS, IMG, Lang, Documents).
+3. Acceptez le remplacement des fichiers fournis : HTML, JS/lang.js, JS/footer.js et Lang/JSON/fr.json, en.json, ta.json.
+4. Ne supprimez pas CSS, IMG, Documents, ni les autres fichiers JS. Aucun script Python n'est nécessaire. N'exécutez pas à nouveau l'ancien script mettre_a_jour_traductions.py.
+5. Ouvrez HTML/Accueil.html avec Live Server, puis rechargez avec Ctrl+F5. Testez les trois drapeaux et naviguez entre les pages.
+
+Les dictionnaires ont 274 clés communes. Les noms de technologies, marques et projets restent inchangés. Les textes des images de certification et le CV PDF ne sont pas traduits.
+Vérifications effectuées : syntaxe JavaScript, correspondance des clés et changements de langue sur les 11 pages dans Chromium avec ressources simulées. L'environnement ne permettait pas de naviguer sur le serveur local réel ; le rendu complet avec les CSS et images d'origine reste à vérifier sur votre PC.

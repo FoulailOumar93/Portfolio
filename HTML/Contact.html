@@ -2,158 +2,92 @@
 
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="../IMG/Contact Icon.png" type="image/jpeg">
-
- <title> Contact</title>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-  />
-
-  <link rel="stylesheet" href="../CSS/styles.css" />
-</head>
-
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../IMG/Contact Icon.png" rel="icon" type="image/jpeg"/>
+<title data-i18n="contact_contact_oumar_foulail_front_end_react">Contact – Oumar Foulail, Front-End React</title>
+<meta content="Contact professionnel d’Oumar Foulail, développeur Web Front-End junior React en Île-de-France." data-i18n-content="contact_meta_description" name="description"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<link href="../CSS/styles.css" rel="stylesheet"/>
+</link></head>
 <body>
-
-  <!-- Theme Switch -->
-
-  <div id="theme-switch" class="theme-switch">
-    <i class="fas fa-moon"></i>
-  </div>
-
-  <!-- Menu -->
-
-  <div id="menu-container"></div>
-
-  <main class="wrapper">
-
-
+<!-- Theme Switch -->
+<div class="theme-switch" id="theme-switch">
+<i class="fas fa-moon"></i>
+</div>
+<!-- Menu -->
+<div id="menu-container"></div>
+<main class="wrapper">
 <!-- HERO -->
 <section class="hero">
-
-  <h1>Contact</h1>
-
-  <p class="subtitle">
+<h1 data-i18n="contact_contact">Contact</h1>
+<p class="subtitle" data-i18n="contact_n_hesitez_pas_a_me_contacter_pour_toute">
     N'hésitez pas à me contacter pour toute question,
     collaboration ou opportunité professionnelle.
   </p>
-
 </section>
-
 <!-- INFOS CONTACT -->
 <section>
-
-  <h2>Mes coordonnées</h2>
-
-  <div class="skills-grid">
-
-    <div class="skill-card">
-      <i class="fas fa-envelope"></i>
-      <span>Email</span>
-      <p>foulailoumar55@gmail.com</p>
-    </div>
-
-    <div class="skill-card">
-      <i class="fab fa-github"></i>
-      <span>GitHub</span>
-      <p>FoulailOumar93</p>
-    </div>
-
-    <div class="skill-card">
-      <i class="fas fa-map-marker-alt"></i>
-      <span>Localisation</span>
-      <p>La Courneuve (93)</p>
-    </div>
-
-  </div>
-
+<h2 data-i18n="contact_mes_coordonnees">Mes coordonnées</h2>
+<div class="skills-grid">
+<div class="skill-card">
+<i class="fas fa-envelope"></i>
+<span data-i18n="contact_email">Email</span>
+<p><a href="mailto:foulailoumar55@gmail.com">foulailoumar55@gmail.com</a></p>
+</div>
+<div class="skill-card">
+<i class="fab fa-github"></i>
+<span>GitHub</span>
+<p><a href="https://github.com/FoulailOumar93" rel="noopener noreferrer" target="_blank">FoulailOumar93</a></p>
+</div>
+<div class="skill-card">
+<i class="fab fa-linkedin"></i>
+<span>LinkedIn</span>
+<p><a href="https://www.linkedin.com/in/oumar-foulail-9b0232178/" rel="noopener noreferrer" target="_blank">Oumar Foulail</a></p>
+</div>
+<div class="skill-card">
+<i class="fas fa-map-marker-alt"></i>
+<span data-i18n="contact_localisation">Localisation</span>
+<p>La Courneuve (93)</p>
+</div>
+</div>
 </section>
-
 <!-- FORMULAIRE -->
 <section class="about">
-
-  <h2>Formulaire de contact</h2>
-
-  <form
-    class="contact-form"
-    action="https://formspree.io/f/mrbkqaeb"
-    method="POST"
-  >
-
-    <div class="form-group">
-      <label>Email</label>
-
-      <input
-        type="email"
-        name="email"
-        placeholder="Votre adresse email"
-        required
-      />
-    </div>
-
-    <div class="form-group">
-      <label>Message</label>
-
-      <textarea
-        name="message"
-        placeholder="Votre message..."
-        rows="6"
-        required
-      ></textarea>
-    </div>
-
-    <button
-      type="submit"
-      class="cv-btn"
-    >
+<h2 data-i18n="contact_formulaire_de_contact">Formulaire de contact</h2>
+<form action="https://formspree.io/f/mrbkqaeb" class="contact-form" method="POST">
+<div class="form-group">
+<label data-i18n="contact_email_2" for="contact-email">Email</label>
+<input data-i18n-placeholder="contact_email_placeholder" id="contact-email" name="email" placeholder="Votre adresse email" required="" type="email"/>
+</div>
+<div class="form-group">
+<label data-i18n="contact_message" for="contact-message">Message</label>
+<textarea data-i18n-placeholder="contact_message_placeholder" id="contact-message" name="message" placeholder="Votre message..." required="" rows="6"></textarea>
+</div>
+<button class="cv-btn" data-i18n="contact_envoyer_le_message" type="submit">
       Envoyer le message
     </button>
-
-  </form>
-
+</form>
 </section>
-
 <!-- DISPO -->
 <section class="about">
-
-  <h2>Disponibilité</h2>
-
-  <p>
-    Je suis actuellement à la recherche d'opportunités
-    dans les domaines du développement web,
-    du support informatique ou des métiers du numérique.
+<h2 data-i18n="contact_disponibilite">Disponibilité</h2>
+<p data-i18n="contact_je_recherche_un_poste_de_developpeur_fro">
+    Je recherche un poste de développeur Front-End junior en Île-de-France.
   </p>
-
-  <p>
+<p data-i18n="contact_vous_pouvez_me_contacter_directement_via">
     Vous pouvez me contacter directement via le formulaire
     ci-dessus ou par email.
   </p>
-
 </section>
-
-
-  </main>
-
-  <!-- Footer -->
-
-  <div id="footer-container"></div>
-
-  <script src="../JS/toggleTheme.js" defer></script>
-
-  <script src="../JS/menu.js" defer></script>
-
-  <script src="../JS/footer.js" defer></script>
-
-  <script src="../JS/lang.js" defer></script>
-
+</main>
+<!-- Footer -->
+<div id="footer-container"></div>
+<script defer="" src="../JS/toggleTheme.js"></script>
+<script defer="" src="../JS/menu.js"></script>
+<script defer="" src="../JS/footer.js"></script>
+<script defer="" src="../JS/lang.js"></script>
 </body>
 </html>

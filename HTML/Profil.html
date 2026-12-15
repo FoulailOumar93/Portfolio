@@ -1,194 +1,133 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="../IMG/Profil Icon.png" type="image/jpeg">
-  <title> Profil</title>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-  />
-
-  <link rel="stylesheet" href="../CSS/styles.css" />
-</head>
-
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="../IMG/Profil Icon.png" rel="icon" type="image/jpeg"/>
+<title data-i18n="profil_profil_oumar_foulail_front_end_react">Profil – Oumar Foulail, Front-End React</title>
+<meta content="Parcours, compétences et objectif professionnel d’Oumar Foulail, développeur Front-End junior React." data-i18n-content="profil_meta_description" name="description"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<link href="../CSS/styles.css" rel="stylesheet"/>
+</link></head>
 <body>
-
-  <div id="theme-switch" class="theme-switch">
-    <i class="fas fa-moon"></i>
-  </div>
-
-  <div id="menu-container"></div>
-
-  <main class="wrapper">
-
-    <!-- HERO -->
-    <section class="hero">
-      <h1>Profil</h1>
-
-      <p class="subtitle">
-        Découvrez mon parcours, mes objectifs et mes qualités professionnelles.
+<div class="theme-switch" id="theme-switch">
+<i class="fas fa-moon"></i>
+</div>
+<div id="menu-container"></div>
+<main class="wrapper">
+<!-- HERO -->
+<section class="hero">
+<h1 data-i18n="profil_profil">Profil</h1>
+<p class="subtitle" data-i18n="profil_developpeur_web_front_end_junior_react">
+        Développeur Web Front-End junior (React)
       </p>
-
-      <a
-        href="../Documents/PDF/CV Oumar Foulail.pdf"
-        class="cv-btn"
-        download
-      >
+<a class="cv-btn" data-i18n="profil_telecharger_mon_cv" download="" href="../Documents/PDF/CV Oumar Foulail.pdf">
         Télécharger mon CV
       </a>
-    </section>
-
-    <!-- PRESENTATION -->
-    <section class="about">
-      <h2>Qui suis-je ?</h2>
-
-      <p>
-        Je m'appelle Foulail Oumar et je suis étudiant chez O'Clock
-        en Développement Web et Web Mobile.
+</section>
+<!-- PRESENTATION -->
+<section class="about">
+<h2 data-i18n="profil_qui_suis_je">Qui suis-je ?</h2>
+<p data-i18n="profil_forme_chez_oclock_promotion_barcelone_je">
+        Formé chez O’clock (promotion Barcelone), je suis titulaire du CCP1 du titre professionnel Développeur Web et Web Mobile (DWWM).
       </p>
-
-      <p>
-        Passionné par l'informatique, le développement web et les nouvelles
-        technologies, je construis progressivement mon parcours à travers
-        différents projets personnels et professionnels.
+<p data-i18n="profil_je_developpe_des_interfaces_web_responsi">
+        Je développe des interfaces web responsives avec HTML, CSS, JavaScript et React.
       </p>
-
-      <p>
-        Mon objectif est de continuer à développer mes compétences techniques,
-        gagner en autonomie et évoluer vers des métiers liés au développement web
-        ou au support informatique.
+<p data-i18n="profil_mes_projets_mont_egalement_permis_dabord">
+        Mes projets m’ont également permis d’aborder le back-end, les API REST et les bases de données avec Node.js, Express et PostgreSQL.
       </p>
-    </section>
-
-    <!-- PARCOURS -->
-    <section class="about">
-      <h2>Mon parcours</h2>
-
-      <p>
-        J'ai suivi une formation intensive chez O'Clock afin d'acquérir les bases
-        du développement web moderne : HTML, CSS, JavaScript, Git, GitHub, Node.js,
-        Express, React et PostgreSQL.
+</section>
+<!-- PARCOURS -->
+<section class="about">
+<h2 data-i18n="profil_mon_parcours">Mon parcours</h2>
+<p data-i18n="profil_jai_suivi_le_bts_sio_option_slam_au_lyce">
+        J’ai suivi le BTS SIO option SLAM au lycée Voillaume de 2022 à 2024. Je prépare l’examen 2027 en candidat libre. J’ai ensuite suivi la formation DWWM chez O’clock et validé le CCP1 en 2026.
       </p>
-
-      <p>
+<p data-i18n="profil_a_travers_mes_projets_comme_cinedelices">
         À travers mes projets comme CinéDélices, AppMeteo et Nexora, j'ai appris
         à structurer une application, corriger des bugs, améliorer l'interface
         utilisateur et déployer mes réalisations en ligne.
       </p>
-    </section>
-
-    <!-- COMPETENCES -->
-    <section>
-      <h2>Compétences principales</h2>
-
-      <div class="skills-grid">
-
-        <div class="skill-card">
-          <i class="fab fa-html5"></i>
-          <span>HTML5</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fab fa-css3-alt"></i>
-          <span>CSS3</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fab fa-js"></i>
-          <span>JavaScript</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fas fa-code"></i>
-          <span>JSON</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fab fa-git-alt"></i>
-          <span>Git</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fab fa-github"></i>
-          <span>GitHub</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fas fa-cloud"></i>
-          <span>Vercel</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fas fa-mobile-alt"></i>
-          <span>Responsive</span>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- QUALITES -->
-    <section>
-      <h2>Qualités professionnelles</h2>
-
-      <div class="skills-grid">
-
-        <div class="skill-card">
-          <i class="fas fa-search"></i>
-          <span>Curiosité</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fas fa-user-check"></i>
-          <span>Autonomie</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fas fa-tools"></i>
-          <span>Résolution de problèmes</span>
-        </div>
-
-        <div class="skill-card">
-          <i class="fas fa-clock"></i>
-          <span>Persévérance</span>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- OBJECTIF -->
-    <section class="about">
-      <h2>Objectif professionnel</h2>
-
-      <p>
-        Je souhaite continuer à progresser dans le domaine du numérique,
-        notamment dans le développement web, l'intégration front-end ou le
-        support informatique.
+</section>
+<!-- COMPETENCES -->
+<section>
+<h2 data-i18n="profil_competences_principales">Compétences principales</h2>
+<div class="skills-grid">
+<div class="skill-card">
+<i class="fab fa-html5"></i>
+<span>HTML5</span>
+</div>
+<div class="skill-card">
+<i class="fab fa-css3-alt"></i>
+<span>CSS3</span>
+</div>
+<div class="skill-card">
+<i class="fab fa-js"></i>
+<span>JavaScript</span>
+</div>
+<div class="skill-card">
+<i class="fab fa-react"></i>
+<span>React</span>
+</div>
+<div class="skill-card">
+<i class="fab fa-git-alt"></i>
+<span>Git</span>
+</div>
+<div class="skill-card">
+<i class="fab fa-github"></i>
+<span>GitHub</span>
+</div>
+<div class="skill-card">
+<i class="fas fa-cloud"></i>
+<span>Vercel</span>
+</div>
+<div class="skill-card">
+<i class="fas fa-mobile-alt"></i>
+<span data-i18n="profil_responsive">Responsive</span>
+</div>
+</div>
+</section>
+<!-- QUALITES -->
+<section>
+<h2 data-i18n="profil_qualites_professionnelles">Qualités professionnelles</h2>
+<div class="skills-grid">
+<div class="skill-card">
+<i class="fas fa-search"></i>
+<span data-i18n="profil_curiosite">Curiosité</span>
+</div>
+<div class="skill-card">
+<i class="fas fa-user-check"></i>
+<span data-i18n="profil_autonomie">Autonomie</span>
+</div>
+<div class="skill-card">
+<i class="fas fa-tools"></i>
+<span data-i18n="profil_resolution_de_problemes">Résolution de problèmes</span>
+</div>
+<div class="skill-card">
+<i class="fas fa-clock"></i>
+<span data-i18n="profil_perseverance">Persévérance</span>
+</div>
+</div>
+</section>
+<!-- OBJECTIF -->
+<section class="about">
+<h2 data-i18n="profil_objectif_professionnel">Objectif professionnel</h2>
+<p data-i18n="profil_je_recherche_un_poste_de_developpeur_fro">
+        Je recherche un poste de développeur Front-End junior en Île-de-France.
       </p>
-
-      <p>
-        Mon objectif est de rejoindre une structure dans laquelle je pourrai
-        apprendre, contribuer à des projets concrets et développer mes compétences
-        sur le long terme.
+<p data-i18n="profil_je_souhaite_rejoindre_une_equipe_de_deve">
+        Je souhaite rejoindre une équipe de développement et contribuer à la création et à l’amélioration d’interfaces web.
       </p>
-    </section>
-
-  </main>
-
-  <div id="footer-container"></div>
-
-  <script src="../JS/toggleTheme.js" defer></script>
-  <script src="../JS/menu.js" defer></script>
-  <script src="../JS/footer.js" defer></script>
-  <script src="../JS/lang.js" defer></script>
-
+</section>
+</main>
+<div id="footer-container"></div>
+<script defer="" src="../JS/toggleTheme.js"></script>
+<script defer="" src="../JS/menu.js"></script>
+<script defer="" src="../JS/footer.js"></script>
+<script defer="" src="../JS/lang.js"></script>
 </body>
 </html>
