@@ -1,166 +1,783 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="fr">
+
 <head>
-<meta charset="utf-8"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="../IMG/Projet Icon.png" rel="icon" type="image/jpeg"/>
-<title data-i18n="projets_projets_react_oumar_foulail">Projets React – Oumar Foulail</title>
-<meta content="Découvrez CinéDélices, AppMeteo et Nexora : fonctionnalités, technologies, démos et code source." data-i18n-content="projets_meta_description" name="description"/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
-<link href="../CSS/styles.css" rel="stylesheet"/>
-</link></head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="../IMG/Projet Icon.png" rel="icon" type="image/jpeg">
+
+    <title data-i18n="projets_projets_react_oumar_foulail">
+        Projets React – Oumar Foulail
+    </title>
+
+    <meta name="description"
+        content="Découvrez CinéDélices, AppMeteo et Nexora : fonctionnalités, technologies, démos et code source."
+        data-i18n-content="projets_meta_description">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <link href="../CSS/styles.css" rel="stylesheet">
+</head>
+
 <body>
-<div class="theme-switch" id="theme-switch">
-<i class="fas fa-moon"></i>
-</div>
-<div id="menu-container"></div>
-<main class="wrapper">
-<section>
-<h2 data-i18n="projets_projets_principaux">Projets principaux</h2>
-<div class="project-grid">
-<article class="project-card">
-<h3>🍽️ CinéDélices</h3>
-<a href="../IMG/CinéDélices/home-page.jpg" rel="noopener noreferrer" target="_blank"><div class="img-wrapper"><img alt="Capture de la page d’accueil de CinéDélices" data-i18n-alt="projets_capture_de_la_page_daccueil_de_cinedelic_alt" loading="lazy" src="../IMG/CinéDélices/home-page.jpg"/></div></a>
-<p data-i18n="projets_projet_de_fin_de_formation_oclock_centra"><strong data-i18n="projets_contexte_et_objectif">Contexte et objectif :</strong> Projet de fin de formation O’clock : centraliser les recettes inspirées de films, séries et mangas.</p>
-<p data-i18n="projets_recherche_de_recettes_inscription_et_con"><strong data-i18n="projets_fonctionnalites">Fonctionnalités :</strong> Recherche de recettes, inscription et connexion, rôles utilisateur et administrateur, CRUD, ajout d’images et validation des contenus.</p>
-<p data-i18n="projets_react_pour_les_interfaces_express_pour_l"><strong data-i18n="projets_choix_techniques">Choix techniques :</strong> React pour les interfaces, Express pour l’API et PostgreSQL/Sequelize pour les relations entre recettes et œuvres.</p>
-<p><strong data-i18n="projets_technologies">Technologies :</strong> React, Vite, Node.js, Express, PostgreSQL, Sequelize, JWT, Render, Vercel.</p>
-<p><a data-i18n="projets_demo_en_ligne" href="https://cinedelices-weld.vercel.app/" rel="noopener noreferrer" target="_blank">🔗 Démo en ligne</a></p>
-<p><a data-i18n="projets_code_source" href="https://github.com/FoulailOumar93/Projet-CineDelices" rel="noopener noreferrer" target="_blank">💻 Code source</a></p>
-<p><a data-i18n="projets_voir_les_autres_captures_du_projet" href="OClock.html">Voir les autres captures du projet</a></p>
-</article>
-<article class="project-card">
-<h3>🌦️ AppMeteo</h3>
-<a href="#galerie-appmeteo"><div class="img-wrapper"><img src="../IMG/AppMeteo/paris-meteo.webp" alt="Interface météo AppMeteo affichant Paris" data-i18n-alt="appmeteo_paris_alt" loading="lazy" /></div></a>
-<p data-i18n="projets_application_meteo_permettant_de_retrouve"><strong data-i18n="projets_contexte_et_objectif_2">Contexte et objectif :</strong> Application météo permettant de retrouver les informations locales d’une ville dans une interface responsive.</p>
-<p data-i18n="projets_recherche_de_villes_geolocalisation_mete"><strong data-i18n="projets_fonctionnalites_2">Fonctionnalités :</strong> Recherche de villes, géolocalisation, météo actuelle, favoris et horloge mondiale.</p>
-<p data-i18n="projets_react_pour_linterface_dynamique_api_open"><strong data-i18n="projets_choix_techniques_2">Choix techniques :</strong> React pour l’interface dynamique, API Open-Meteo pour les données météo, Vite pour le développement.</p>
-<p><strong data-i18n="projets_technologies_2">Technologies :</strong> React, Vite, JavaScript, CSS, API Open-Meteo, Vercel.</p>
-<p><a data-i18n="projets_demo_en_ligne_2" href="https://weatheroom.vercel.app/" rel="noopener noreferrer" target="_blank">🔗 Démo en ligne</a></p>
-<p><a data-i18n="projets_code_source_2" href="https://github.com/FoulailOumar93/AppMeteo" rel="noopener noreferrer" target="_blank">💻 Code source</a></p>
-<p><a href="#galerie-appmeteo" data-i18n="appmeteo_gallery_link">Voir les captures du projet</a></p>
-</article>
-<article class="project-card">
-<h3>🛍️ Nexora</h3>
-<p data-i18n="projets_projet_de_boutique_e_commerce_inspiree_d"><strong data-i18n="projets_contexte_et_objectif_3">Contexte et objectif :</strong> Projet de boutique e-commerce inspirée du Tamil Nadu, dédiée aux vêtements et accessoires.</p>
-<p data-i18n="projets_catalogue_collections_panier_et_interfac"><strong data-i18n="projets_fonctionnalites_3">Fonctionnalités :</strong> Catalogue, collections, panier et interface adaptée aux ordinateurs et mobiles.</p>
-<p data-i18n="projets_react_pour_structurer_les_interfaces_en"><strong data-i18n="projets_choix_techniques_3">Choix techniques :</strong> React pour structurer les interfaces en composants, JavaScript pour les interactions et CSS pour le responsive design.</p>
-<p><strong data-i18n="projets_technologies_3">Technologies :</strong> React, Vite, JavaScript, CSS, Vercel.</p>
-<p><a data-i18n="projets_demo_en_ligne_3" href="https://nexora-phi-two.vercel.app/" rel="noopener noreferrer" target="_blank">🔗 Démo en ligne</a></p>
-<p><a data-i18n="projets_code_source_3" href="https://github.com/FoulailOumar93/Nexora" rel="noopener noreferrer" target="_blank">💻 Code source</a></p>
-</article>
-</div>
-</section>
-<section id="galerie-appmeteo">
-<h2 data-i18n="appmeteo_gallery_title">AppMeteo – Aperçu de l’application</h2>
-<div class="project-grid">
-<article class="project-card">
-<h3 data-i18n="appmeteo_paris_title">Météo à Paris</h3>
-<a href="../IMG/AppMeteo/paris-meteo.webp" target="_blank" rel="noopener noreferrer"><div class="img-wrapper"><img src="../IMG/AppMeteo/paris-meteo.webp" alt="Interface météo AppMeteo affichant Paris" data-i18n-alt="appmeteo_paris_alt" loading="lazy" /></div></a>
-<p data-i18n="appmeteo_paris_desc">Conditions actuelles, température ressentie, humidité et recherche de ville.</p>
-</article>
-<article class="project-card">
-<h3 data-i18n="appmeteo_favoris_title">Gestion des favoris</h3>
-<a href="../IMG/AppMeteo/favoris.webp" target="_blank" rel="noopener noreferrer"><div class="img-wrapper"><img src="../IMG/AppMeteo/favoris.webp" alt="Panneau des villes favorites dans AppMeteo" data-i18n-alt="appmeteo_favoris_alt" loading="lazy" /></div></a>
-<p data-i18n="appmeteo_favoris_desc">Accès rapide aux villes enregistrées et possibilité de les supprimer.</p>
-</article>
-<article class="project-card">
-<h3 data-i18n="appmeteo_avadi_title">Heure locale à Avadi</h3>
-<a href="../IMG/AppMeteo/avadi-heure-locale.webp" target="_blank" rel="noopener noreferrer"><div class="img-wrapper"><img src="../IMG/AppMeteo/avadi-heure-locale.webp" alt="AppMeteo affichant la météo et l’heure locale à Avadi, en Inde" data-i18n-alt="appmeteo_avadi_alt" loading="lazy" /></div></a>
-<p data-i18n="appmeteo_avadi_desc">Affichage de la météo et de la date et de l’heure locales selon la ville recherchée.</p>
-</article>
-</div>
-</section>
-<section>
-<h2 data-i18n="projets_experiences_et_projets_professionnels">Expériences et projets professionnels</h2>
-<div class="project-grid">
-<article class="project-card">
-<h3>🏢 RCAB Technologies</h3>
-<p data-i18n="projets_assistant_developpeur_web_stage_septembr">
-            Assistant développeur web – Stage, septembre à novembre 2025, Saint-Denis. Création et personnalisation de sites WordPress.
-          </p>
-<p data-i18n="projets_wordpress_elementor_forminator_integrati">
-<strong data-i18n="projets_missions">Missions :</strong> WordPress, Elementor, Forminator,
-            intégration de contenu et optimisation responsive.
-          </p>
-</article>
-<article class="project-card">
-<h3>💻 NTIC Center Corporation</h3>
-<p data-i18n="projets_assistant_developpeur_web_stage_janvier">
-            Assistant développeur web – Stage, janvier à mars 2024, Saint-Denis. Développement web et gestion de données.
-          </p>
-<p data-i18n="projets_application_imdb_en_php_sql_blog_symfony">
-<strong data-i18n="projets_projets">Projets :</strong> application IMDB en PHP/SQL,
-            blog Symfony, gestion d'articles, catégories et administration.
-          </p>
-</article>
-<article class="project-card">
-<h3 data-i18n="projets_mairie_de_la_courneuve">🏛️ Mairie de La Courneuve</h3>
-<p data-i18n="projets_assistant_technicien_reseau_stage_mai_a">
-            Assistant technicien réseau – Stage, mai à juin 2023. Support informatique et assistance aux utilisateurs.
-          </p>
-<p data-i18n="projets_installation_et_configuration_de_postes">
-<strong data-i18n="projets_missions_2">Missions :</strong> installation et configuration de postes, dépannage matériel et logiciel, maintenance à distance avec NinjaOne.
-          </p>
-</article>
-</div>
-</section>
-<section>
-<h2 data-i18n="projets_missions_bts_sio_20222024">Missions BTS SIO (2022–2024)</h2>
-<div class="project-grid">
-<article class="project-card">
-<h3 data-i18n="projets_applications_de_gestion">Applications de gestion</h3>
-<p data-i18n="projets_gsb_missions_1_b_et_2_b_gestion_des_frai">GSB, missions 1-B et 2-B : gestion des frais, requêtes SQL, formulaires et opérations CRUD.</p>
-<p data-i18n="projets_appli_cr_gestion_des_medicaments_famille">Appli-CR : gestion des médicaments, familles et dons, export XML.</p>
-<p data-i18n="projets_php_sql_mvc_xml_et_gestion_de_donnees"><strong data-i18n="projets_competences">Compétences :</strong> PHP, SQL, MVC, XML et gestion de données.</p>
-</article>
-</div>
-</section>
-<section>
-<h2 data-i18n="projets_competences_utilisees">Compétences utilisées</h2>
-<div class="skills-grid">
-<div class="skill-card">
-<i class="fab fa-html5"></i>
-<span>HTML</span>
-</div>
-<div class="skill-card">
-<i class="fab fa-css3-alt"></i>
-<span>CSS</span>
-</div>
-<div class="skill-card">
-<i class="fab fa-js"></i>
-<span>JavaScript</span>
-</div>
-<div class="skill-card">
-<i class="fab fa-react"></i>
-<span>React</span>
-</div>
-<div class="skill-card">
-<i class="fab fa-node-js"></i>
-<span>Node.js</span>
-</div>
-<div class="skill-card">
-<i class="fas fa-database"></i>
-<span>PostgreSQL</span>
-</div>
-<div class="skill-card">
-<i class="fab fa-wordpress"></i>
-<span>WordPress</span>
-</div>
-<div class="skill-card">
-<i class="fab fa-github"></i>
-<span>GitHub</span>
-</div>
-</div>
-</section>
-</main>
-<div id="footer-container"></div>
-<script defer="" src="../JS/toggleTheme.js"></script>
-<script defer="" src="../JS/menu.js"></script>
-<script defer="" src="../JS/footer.js"></script>
-<script defer="" src="../JS/lang.js"></script>
+
+    <div class="theme-switch" id="theme-switch">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <div id="menu-container"></div>
+
+    <main class="wrapper">
+
+        <!-- PROJETS PRINCIPAUX -->
+
+        <section>
+
+            <h2 data-i18n="projets_projets_principaux">
+                Projets principaux
+            </h2>
+
+            <div class="project-grid">
+
+                <!-- CINÉDÉLICES -->
+
+                <article class="project-card">
+
+                    <h3>🍽️ CinéDélices</h3>
+
+                    <a href="../IMG/CinéDélices/home-page.jpg"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/CinéDélices/home-page.jpg"
+                                alt="Capture de la page d’accueil de CinéDélices"
+                                data-i18n-alt="projets_capture_de_la_page_daccueil_de_cinedelic_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="projets_projet_de_fin_de_formation_oclock_centra">
+                        <strong data-i18n="projets_contexte_et_objectif">
+                            Contexte et objectif :
+                        </strong>
+                        Projet de fin de formation O’clock :
+                        centraliser les recettes inspirées de films,
+                        séries et mangas.
+                    </p>
+
+                    <p data-i18n="projets_recherche_de_recettes_inscription_et_con">
+                        <strong data-i18n="projets_fonctionnalites">
+                            Fonctionnalités :
+                        </strong>
+                        Recherche de recettes, inscription et connexion,
+                        rôles utilisateur et administrateur, CRUD,
+                        ajout d’images et validation des contenus.
+                    </p>
+
+                    <p data-i18n="projets_react_pour_les_interfaces_express_pour_l">
+                        <strong data-i18n="projets_choix_techniques">
+                            Choix techniques :
+                        </strong>
+                        React pour les interfaces, Express pour l’API
+                        et PostgreSQL/Sequelize pour les relations
+                        entre recettes et œuvres.
+                    </p>
+
+                    <p>
+                        <strong data-i18n="projets_technologies">
+                            Technologies :
+                        </strong>
+                        React, Vite, Node.js, Express, PostgreSQL,
+                        Sequelize, JWT, Render, Vercel.
+                    </p>
+
+                    <p>
+                        <a href="https://cinedelices-weld.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="projets_demo_en_ligne">
+                            🔗 Démo en ligne
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://github.com/FoulailOumar93/Projet-CineDelices"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="projets_code_source">
+                            💻 Code source
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="OClock.html"
+                            data-i18n="projets_voir_les_autres_captures_du_projet">
+                            Voir les autres captures du projet
+                        </a>
+                    </p>
+
+                </article>
+
+                <!-- APPMETEO -->
+
+                <article class="project-card">
+
+                    <h3>🌦️ AppMeteo</h3>
+
+                    <a href="#galerie-appmeteo">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/AppMeteo/paris-meteo.webp"
+                                alt="Interface météo AppMeteo affichant Paris"
+                                data-i18n-alt="appmeteo_paris_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="projets_application_meteo_permettant_de_retrouve">
+                        <strong data-i18n="projets_contexte_et_objectif_2">
+                            Contexte et objectif :
+                        </strong>
+                        Application météo permettant de retrouver
+                        les informations locales d’une ville
+                        dans une interface responsive.
+                    </p>
+
+                    <p data-i18n="projets_recherche_de_villes_geolocalisation_mete">
+                        <strong data-i18n="projets_fonctionnalites_2">
+                            Fonctionnalités :
+                        </strong>
+                        Recherche de villes, géolocalisation,
+                        météo actuelle, favoris et horloge mondiale.
+                    </p>
+
+                    <p data-i18n="projets_react_pour_linterface_dynamique_api_open">
+                        <strong data-i18n="projets_choix_techniques_2">
+                            Choix techniques :
+                        </strong>
+                        React pour l’interface dynamique,
+                        API Open-Meteo pour les données météo,
+                        Vite pour le développement.
+                    </p>
+
+                    <p>
+                        <strong data-i18n="projets_technologies_2">
+                            Technologies :
+                        </strong>
+                        React, Vite, JavaScript, CSS,
+                        API Open-Meteo, Vercel.
+                    </p>
+
+                    <p>
+                        <a href="https://weatheroom.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="projets_demo_en_ligne_2">
+                            🔗 Démo en ligne
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://github.com/FoulailOumar93/AppMeteo"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="projets_code_source_2">
+                            💻 Code source
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="#galerie-appmeteo"
+                            data-i18n="appmeteo_gallery_link">
+                            Voir les captures du projet
+                        </a>
+                    </p>
+
+                </article>
+
+                <!-- NEXORA -->
+
+                <article class="project-card">
+
+                    <h3>🛍️ Nexora</h3>
+
+                    <a href="#galerie-nexora">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/Nexora/accueil.webp"
+                                alt="Page d’accueil de la boutique Nexora"
+                                data-i18n-alt="nexora_accueil_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="projets_projet_de_boutique_e_commerce_inspiree_d">
+                        <strong data-i18n="projets_contexte_et_objectif_3">
+                            Contexte et objectif :
+                        </strong>
+                        Projet personnel de boutique e-commerce
+                        inspirée du Tamil Nadu, proposant des
+                        vêtements traditionnels, modernes et
+                        des accessoires.
+                    </p>
+
+                    <p data-i18n="nexora_fonctionnalites">
+                        <strong>Fonctionnalités :</strong>
+                        Catalogue dynamique, recherche de produits,
+                        filtrage par catégorie, collections Homme,
+                        Femme et Enfants, fiches produits,
+                        panier et interface responsive.
+                    </p>
+
+                    <p data-i18n="nexora_choix_techniques">
+                        <strong>Choix techniques :</strong>
+                        React pour la création des interfaces,
+                        Axios pour la communication avec l’API REST,
+                        Node.js et Express pour le serveur,
+                        PostgreSQL pour la gestion des données.
+                    </p>
+
+                    <p>
+                        <strong data-i18n="projets_technologies_3">
+                            Technologies :
+                        </strong>
+                        HTML, CSS, JavaScript, React, Vite,
+                        Axios, Node.js, Express, PostgreSQL,
+                        Neon, GitHub, Render, Vercel.
+                    </p>
+
+                    <p>
+                        <a href="https://nexora-phi-two.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="projets_demo_en_ligne_3">
+                            🔗 Démo en ligne
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://github.com/FoulailOumar93/Nexora"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="projets_code_source_3">
+                            💻 Code source
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="#galerie-nexora"
+                            data-i18n="nexora_gallery_link">
+                            Voir les captures du projet
+                        </a>
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- GALERIE APPMETEO -->
+
+        <section id="galerie-appmeteo">
+
+            <h2 data-i18n="appmeteo_gallery_title">
+                AppMeteo – Aperçu de l’application
+            </h2>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <h3 data-i18n="appmeteo_paris_title">
+                        Météo à Paris
+                    </h3>
+
+                    <a href="../IMG/AppMeteo/paris-meteo.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/AppMeteo/paris-meteo.webp"
+                                alt="Interface météo AppMeteo affichant Paris"
+                                data-i18n-alt="appmeteo_paris_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="appmeteo_paris_desc">
+                        Conditions actuelles, température ressentie,
+                        humidité et recherche de ville.
+                    </p>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3 data-i18n="appmeteo_favoris_title">
+                        Gestion des favoris
+                    </h3>
+
+                    <a href="../IMG/AppMeteo/favoris.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/AppMeteo/favoris.webp"
+                                alt="Panneau des villes favorites dans AppMeteo"
+                                data-i18n-alt="appmeteo_favoris_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="appmeteo_favoris_desc">
+                        Accès rapide aux villes enregistrées
+                        et possibilité de les supprimer.
+                    </p>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3 data-i18n="appmeteo_avadi_title">
+                        Heure locale à Avadi
+                    </h3>
+
+                    <a href="../IMG/AppMeteo/avadi-heure-locale.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/AppMeteo/avadi-heure-locale.webp"
+                                alt="AppMeteo affichant la météo et l’heure locale à Avadi, en Inde"
+                                data-i18n-alt="appmeteo_avadi_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="appmeteo_avadi_desc">
+                        Affichage de la météo et de la date
+                        et de l’heure locales selon la ville recherchée.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- GALERIE NEXORA -->
+
+        <section id="galerie-nexora">
+
+            <h2 data-i18n="nexora_gallery_title">
+                Nexora – Aperçu de la boutique
+            </h2>
+
+            <div class="project-grid">
+
+                <!-- ACCUEIL -->
+
+                <article class="project-card">
+
+                    <h3 data-i18n="nexora_accueil_title">
+                        🏠 Page d’accueil
+                    </h3>
+
+                    <a href="../IMG/Nexora/accueil.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/Nexora/accueil.webp"
+                                alt="Page d’accueil de Nexora"
+                                data-i18n-alt="nexora_accueil_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="nexora_accueil_desc">
+                        Présentation de la marque, bannière promotionnelle
+                        et mise en avant des collections saisonnières.
+                    </p>
+
+                </article>
+
+                <!-- BOUTIQUE -->
+
+                <article class="project-card">
+
+                    <h3 data-i18n="nexora_boutique_title">
+                        🛍️ Boutique
+                    </h3>
+
+                    <a href="../IMG/Nexora/boutique.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/Nexora/boutique.webp"
+                                alt="Catalogue des produits Nexora"
+                                data-i18n-alt="nexora_boutique_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="nexora_boutique_desc">
+                        Catalogue dynamique alimenté par une API REST,
+                        avec recherche et filtrage des produits.
+                    </p>
+
+                </article>
+
+                <!-- FICHE PRODUIT -->
+
+                <article class="project-card">
+
+                    <h3 data-i18n="nexora_produit_title">
+                        👕 Fiche produit
+                    </h3>
+
+                    <a href="../IMG/Nexora/fiche-produit.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/Nexora/fiche-produit.webp"
+                                alt="Fiche détaillée d’un produit Nexora"
+                                data-i18n-alt="nexora_produit_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="nexora_produit_desc">
+                        Consultation des informations,
+                        des visuels et du prix d’un produit.
+                    </p>
+
+                </article>
+
+                <!-- PANIER -->
+
+                <article class="project-card">
+
+                    <h3 data-i18n="nexora_panier_title">
+                        🛒 Panier
+                    </h3>
+
+                    <a href="../IMG/Nexora/panier.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/Nexora/panier.webp"
+                                alt="Panier de la boutique Nexora"
+                                data-i18n-alt="nexora_panier_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="nexora_panier_desc">
+                        Ajout de produits et consultation
+                        des articles sélectionnés dans le panier.
+                    </p>
+
+                </article>
+
+                <!-- COLLECTION KIDS -->
+
+                <article class="project-card">
+
+                    <h3 data-i18n="nexora_kids_title">
+                        🧒 Collection Kids
+                    </h3>
+
+                    <a href="../IMG/Nexora/collection-kids.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/Nexora/collection-kids.webp"
+                                alt="Collection de vêtements pour enfants Nexora"
+                                data-i18n-alt="nexora_kids_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="nexora_kids_desc">
+                        Collection dédiée aux enfants,
+                        associant vêtements modernes et tenues traditionnelles.
+                    </p>
+
+                </article>
+
+                <!-- VERSION MOBILE -->
+
+                <article class="project-card">
+
+                    <h3 data-i18n="nexora_mobile_title">
+                        📱 Version mobile
+                    </h3>
+
+                    <a href="../IMG/Nexora/mobile.webp"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <div class="img-wrapper">
+                            <img
+                                src="../IMG/Nexora/mobile.webp"
+                                alt="Interface mobile de Nexora"
+                                data-i18n-alt="nexora_mobile_alt"
+                                loading="lazy">
+                        </div>
+
+                    </a>
+
+                    <p data-i18n="nexora_mobile_desc">
+                        Interface responsive adaptée aux smartphones
+                        pour faciliter la navigation et la consultation
+                        des produits.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EXPÉRIENCES PROFESSIONNELLES -->
+
+        <section>
+
+            <h2 data-i18n="projets_experiences_et_projets_professionnels">
+                Expériences et projets professionnels
+            </h2>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <h3>🏢 RCAB Technologies</h3>
+
+                    <p data-i18n="projets_assistant_developpeur_web_stage_septembr">
+                        Assistant développeur web – Stage,
+                        septembre à novembre 2025, Saint-Denis.
+                        Création et personnalisation de sites WordPress.
+                    </p>
+
+                    <p data-i18n="projets_wordpress_elementor_forminator_integrati">
+                        <strong data-i18n="projets_missions">
+                            Missions :
+                        </strong>
+                        WordPress, Elementor, Forminator,
+                        intégration de contenu et optimisation responsive.
+                    </p>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>💻 NTIC Center Corporation</h3>
+
+                    <p data-i18n="projets_assistant_developpeur_web_stage_janvier">
+                        Assistant développeur web – Stage,
+                        janvier à mars 2024, Saint-Denis.
+                        Développement web et gestion de données.
+                    </p>
+
+                    <p data-i18n="projets_application_imdb_en_php_sql_blog_symfony">
+                        <strong data-i18n="projets_projets">
+                            Projets :
+                        </strong>
+                        Application IMDB en PHP/SQL,
+                        blog Symfony, gestion d'articles,
+                        catégories et administration.
+                    </p>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3 data-i18n="projets_mairie_de_la_courneuve">
+                        🏛️ Mairie de La Courneuve
+                    </h3>
+
+                    <p data-i18n="projets_assistant_technicien_reseau_stage_mai_a">
+                        Assistant technicien réseau – Stage,
+                        mai à juin 2023.
+                        Support informatique et assistance aux utilisateurs.
+                    </p>
+
+                    <p data-i18n="projets_installation_et_configuration_de_postes">
+                        <strong data-i18n="projets_missions_2">
+                            Missions :
+                        </strong>
+                        Installation et configuration de postes,
+                        dépannage matériel et logiciel,
+                        maintenance à distance avec NinjaOne.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- BTS SIO -->
+
+        <section>
+
+            <h2 data-i18n="projets_missions_bts_sio_20222024">
+                Missions BTS SIO (2022–2024)
+            </h2>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <h3 data-i18n="projets_applications_de_gestion">
+                        Applications de gestion
+                    </h3>
+
+                    <p data-i18n="projets_gsb_missions_1_b_et_2_b_gestion_des_frai">
+                        GSB, missions 1-B et 2-B : gestion des frais,
+                        requêtes SQL, formulaires et opérations CRUD.
+                    </p>
+
+                    <p data-i18n="projets_appli_cr_gestion_des_medicaments_famille">
+                        Appli-CR : gestion des médicaments,
+                        familles et dons, export XML.
+                    </p>
+
+                    <p data-i18n="projets_php_sql_mvc_xml_et_gestion_de_donnees">
+                        <strong data-i18n="projets_competences">
+                            Compétences :
+                        </strong>
+                        PHP, SQL, MVC, XML et gestion de données.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- COMPÉTENCES -->
+
+        <section>
+
+            <h2 data-i18n="projets_competences_utilisees">
+                Compétences utilisées
+            </h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <span>React</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-node-js"></i>
+                    <span>Node.js</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <span>Express</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <span>PostgreSQL</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <span>API REST</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-wordpress"></i>
+                    <span>WordPress</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <span>Git</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-cloud"></i>
+                    <span>Vercel</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <span>Render</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script defer src="../JS/toggleTheme.js"></script>
+    <script defer src="../JS/menu.js"></script>
+    <script defer src="../JS/footer.js"></script>
+    <script defer src="../JS/lang.js"></script>
+
 </body>
+
 </html>
