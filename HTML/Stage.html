@@ -1,73 +1,347 @@
 <!DOCTYPE html>
-
 <html lang="fr">
+
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title data-i18n="stage_title">Mes Stages</title>
-<!-- Fonts & Icons -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
-<!-- Styles -->
-<link href="../CSS/styles.css" rel="stylesheet"/>
-<!-- Scripts -->
-<script defer="" src="../JS/toggleTheme.js"></script>
-<script defer="" src="../JS/menu.js"></script>
-<script defer="" src="../JS/footer.js"></script>
-<script defer="" src="../JS/lang.js"></script>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title data-i18n="projets_experiences_et_projets_professionnels">
+        Expériences et projets professionnels
+    </title>
+
+    <meta name="description"
+        content="Découvrez les expériences professionnelles d’Oumar Foulail en développement web, WordPress et support informatique.">
+
+    <!-- FONTS & ICONS -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        rel="stylesheet">
+
+    <!-- STYLES -->
+
+    <link href="../CSS/styles.css" rel="stylesheet">
+
 </head>
+
 <body>
-<!-- Dark/Light -->
-<div class="theme-switch" id="theme-switch">
-<i class="fas fa-moon"></i>
-</div>
-<div id="menu-container"></div>
-<main class="wrapper">
-<!-- ⭐ RCAB -->
-<section>
-<h1 data-i18n="stage_rcab_title">RCAB Technologies — Assistant développeur web – Stage (2025)</h1>
-<p data-i18n="stage_rcab_desc">
-        Stage effectué du 22 septembre au 14 novembre 2025 dans l’entreprise RCAB Technologies.
-        Création complète d’un site vitrine professionnel sous WordPress.
-      </p>
-<ul>
-<li data-i18n="stage_rcab_1">Installation et configuration WordPress</li>
-<li data-i18n="stage_rcab_2">Création et design des pages avec Elementor</li>
-<li data-i18n="stage_rcab_3">Formulaires avancés via Forminator</li>
-<li data-i18n="stage_rcab_4">Optimisation responsive</li>
-</ul>
-</section>
-<div style="margin-top:60px;"></div>
-<!-- ⭐ NTIC -->
-<section>
-<h1 data-i18n="stage_ntic_title">NTIC Center Corporation — Assistant développeur web – Stage (2024)</h1>
-<p data-i18n="stage_ntic_desc">
-        Stage de 2 mois : développement de deux projets complets.
-      </p>
-<ul>
-<li data-i18n="stage_ntic_1">Projet IMDB en PHP/SQL (CRUD complet)</li>
-<li data-i18n="stage_ntic_2">Blog Symfony avec tableau admin</li>
-</ul>
-</section>
-<div style="margin-top:60px;"></div>
-<!-- ⭐ MAIRIE -->
-<section>
-<h1 data-i18n="stage_mairie_title">Mairie de La Courneuve — Assistant technicien réseau – Stage (2023)</h1>
-<p data-i18n="stage_mairie_desc">
-        Stage au sein du service informatique : assistance aux utilisateurs, installation de postes et dépannage informatique.
-      </p>
-<ul>
-<li data-i18n="stage_mairie_1">Installation et configuration de postes Windows</li>
-<li data-i18n="stage_mairie_2">Dépannage matériel et logiciel</li>
-<li data-i18n="stage_mairie_3">Maintenance à distance avec NinjaOne</li>
-</ul>
-</section>
-</main>
-<div id="footer-container"></div>
-<script>
-    document.addEventListener("DOMContentLoaded", () => {
-      document.querySelectorAll("section").forEach(s => s.classList.add("reveal"));
-    });
-  </script>
+
+    <!-- DARK / LIGHT MODE -->
+
+    <div class="theme-switch" id="theme-switch">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <div id="menu-container"></div>
+
+    <main class="wrapper">
+
+        <!-- EXPERIENCES PROFESSIONNELLES -->
+
+        <section>
+
+            <h1 data-i18n="projets_experiences_et_projets_professionnels">
+                Expériences et projets professionnels
+            </h1>
+
+            <div class="project-grid">
+
+                <!-- RCAB TECHNOLOGIES -->
+
+                <article class="project-card">
+
+                    <h3>
+                        <i class="fas fa-building" aria-hidden="true"></i>
+                        RCAB Technologies
+                    </h3>
+
+                    <p data-i18n="stage_rcab_title">
+                        RCAB Technologies — Assistant développeur web – Stage (2025)
+                    </p>
+
+                    <p data-i18n="stage_rcab_desc">
+                        Stage effectué du 22 septembre au 14 novembre 2025
+                        dans l’entreprise RCAB Technologies.
+                        Création complète d’un site vitrine professionnel
+                        sous WordPress.
+                    </p>
+
+                    <h4 data-i18n="projets_missions">
+                        Missions :
+                    </h4>
+
+                    <ul>
+
+                        <li data-i18n="stage_rcab_1">
+                            Installation et configuration WordPress
+                        </li>
+
+                        <li data-i18n="stage_rcab_2">
+                            Création et design des pages avec Elementor
+                        </li>
+
+                        <li data-i18n="stage_rcab_3">
+                            Formulaires avancés via Forminator
+                        </li>
+
+                        <li data-i18n="stage_rcab_4">
+                            Optimisation responsive
+                        </li>
+
+                    </ul>
+
+                    <p>
+
+                        <strong data-i18n="projets_technologies">
+                            Technologies :
+                        </strong>
+
+                        WordPress, Elementor, Forminator,
+                        HTML, CSS, Responsive Design.
+
+                    </p>
+
+                </article>
+
+                <!-- NTIC CENTER CORPORATION -->
+
+                <article class="project-card">
+
+                    <h3>
+                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                        NTIC Center Corporation
+                    </h3>
+
+                    <p data-i18n="stage_ntic_title">
+                        NTIC Center Corporation — Assistant développeur web – Stage (2024)
+                    </p>
+
+                    <p data-i18n="stage_ntic_desc">
+                        Stage de 2 mois :
+                        développement de deux projets complets.
+                    </p>
+
+                    <h4 data-i18n="projets_missions">
+                        Missions :
+                    </h4>
+
+                    <ul>
+
+                        <li data-i18n="stage_ntic_1">
+                            Projet IMDB en PHP/SQL (CRUD complet)
+                        </li>
+
+                        <li data-i18n="stage_ntic_2">
+                            Blog Symfony avec tableau admin
+                        </li>
+
+                    </ul>
+
+                    <p>
+
+                        <strong data-i18n="projets_technologies">
+                            Technologies :
+                        </strong>
+
+                        PHP, Symfony, SQL, HTML, CSS, CRUD.
+
+                    </p>
+
+                </article>
+
+                <!-- MAIRIE DE LA COURNEUVE -->
+
+                <article class="project-card">
+
+                    <h3>
+                        <i class="fas fa-landmark" aria-hidden="true"></i>
+                        Mairie de La Courneuve
+                    </h3>
+
+                    <p data-i18n="stage_mairie_title">
+                        Mairie de La Courneuve — Assistant technicien réseau – Stage (2023)
+                    </p>
+
+                    <p data-i18n="stage_mairie_desc">
+                        Stage au sein du service informatique :
+                        assistance aux utilisateurs,
+                        installation de postes et dépannage informatique.
+                    </p>
+
+                    <h4 data-i18n="projets_missions">
+                        Missions :
+                    </h4>
+
+                    <ul>
+
+                        <li data-i18n="stage_mairie_1">
+                            Installation et configuration de postes Windows
+                        </li>
+
+                        <li data-i18n="stage_mairie_2">
+                            Dépannage matériel et logiciel
+                        </li>
+
+                        <li data-i18n="stage_mairie_3">
+                            Maintenance à distance avec NinjaOne
+                        </li>
+
+                    </ul>
+
+                    <p>
+
+                        <strong data-i18n="projets_technologies">
+                            Technologies :
+                        </strong>
+
+                        Windows, NinjaOne, Helpdesk.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- COMPETENCES TECHNIQUES -->
+
+        <section>
+
+            <h2 data-i18n="projets_competences_utilisees">
+                Compétences utilisées
+            </h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <i class="fab fa-wordpress" aria-hidden="true"></i>
+                    <span>WordPress</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-elementor" aria-hidden="true"></i>
+                    <span>Elementor</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-html5" aria-hidden="true"></i>
+                    <span>HTML5</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt" aria-hidden="true"></i>
+                    <span>CSS3</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-php" aria-hidden="true"></i>
+                    <span>PHP</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-symfony" aria-hidden="true"></i>
+                    <span>Symfony</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-database" aria-hidden="true"></i>
+                    <span>SQL</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-windows" aria-hidden="true"></i>
+                    <span>Windows</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-desktop" aria-hidden="true"></i>
+                    <span>NinjaOne</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-headset" aria-hidden="true"></i>
+                    <span>Helpdesk</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- QUALITES PROFESSIONNELLES -->
+
+        <section>
+
+            <h2 data-i18n="profil_qualites_professionnelles">
+                Qualités professionnelles
+            </h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <i class="fas fa-lightbulb" aria-hidden="true"></i>
+
+                    <span data-i18n="profil_curiosite">
+                        Curiosité
+                    </span>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-user-check" aria-hidden="true"></i>
+
+                    <span data-i18n="profil_autonomie">
+                        Autonomie
+                    </span>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-tools" aria-hidden="true"></i>
+
+                    <span data-i18n="profil_resolution_de_problemes">
+                        Résolution de problèmes
+                    </span>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <i class="fas fa-bullseye" aria-hidden="true"></i>
+
+                    <span data-i18n="profil_perseverance">
+                        Persévérance
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <div id="footer-container"></div>
+
+    <!-- SCRIPTS -->
+
+    <script defer src="../JS/toggleTheme.js"></script>
+    <script defer src="../JS/menu.js"></script>
+    <script defer src="../JS/footer.js"></script>
+    <script defer src="../JS/lang.js"></script>
+
 </body>
+
 </html>
